@@ -108,12 +108,11 @@ def grid(rings: int = 4, p: int = 6, q: int = 6) -> list[FaceGrid]:
     quads = [quad for face in faces for quad in face_quads(face)]
     colours = two_colours(quads)
     per_face = 4 * p
-    step = 3 * per_face
     return [
         FaceGrid(
             face.center,
-            tuple(quads[index * step : (index + 1) * step]),
-            tuple(colours[index * step : (index + 1) * step]),
+            tuple(quads[index * per_face : (index + 1) * per_face]),
+            tuple(colours[index * per_face : (index + 1) * per_face]),
         )
         for index, face in enumerate(faces)
     ]

@@ -65,6 +65,11 @@ def index():
     return render_template("index.html")
 
 
+@app.get("/favicon.ico")
+def favicon():
+    return app.send_static_file("icon.svg")
+
+
 @app.get("/api/quads")
 def quads():
     if RINGS not in _cache:
