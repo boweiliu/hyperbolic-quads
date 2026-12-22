@@ -9,11 +9,11 @@ const canvas = document.getElementById("disk");
 const ctx = canvas.getContext("2d");
 
 const PAPER = "#f4f1e8";
-// Type A (the corner kite) is the irregular one: blue / green.
-// Type B (the three-right-angle quad) is the more rectangular one: red / yellow.
+// Type A (the corner kite) is the irregular one: light blue / dark blue.
+// Type B (the three-right-angle quad) is the more rectangular one: light red / dark red.
 const FILL = [
-  ["#5d87ad", "#85a97c"],
-  ["#cd5c4f", "#e5c15e"],
+  ["#a6c8e0", "#2c5f86"],
+  ["#e8a79c", "#8f2a22"],
 ];
 
 const MIN_ZOOM = 0.4;

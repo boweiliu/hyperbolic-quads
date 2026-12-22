@@ -8,8 +8,8 @@ An interactive view of the all-quadrilateral grid of the hyperbolic plane: the
 - **Q / E** zoom out and in (Shift for faster).
 - Drag to pull the grid, scroll to zoom.
 
-Type B quads, the three-right-angle rectangles, are red and yellow; type A
-quads, the corner kites, are blue and green. Neighbouring quads always differ.
+Type B quads, the three-right-angle rectangles, are light and dark red; type A
+quads, the corner kites, are light and dark blue. Neighbouring quads always differ.
 
 ## Running
 
