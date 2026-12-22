@@ -7,6 +7,7 @@ dependencies = ["flask>=3.1,<4"]
 
 [project.scripts]
 hyperbolic-quads = "hyperbolic_quads.webapp:main"
+hyperbolic-quads-site = "hyperbolic_quads.build_site:main"
 
 [build-system]
 requires = ["hatchling"]

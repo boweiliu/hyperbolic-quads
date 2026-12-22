@@ -62,7 +62,7 @@ _cache: dict[int, dict] = {}
 
 @app.get("/")
 def index():
-    return render_template("index.html")
+    return render_template("index.html", prefix="/static/")
 
 
 @app.get("/favicon.ico")
@@ -71,6 +71,7 @@ def favicon():
 
 
 @app.get("/api/quads")
+@app.get("/quads.json")
 def quads():
     if RINGS not in _cache:
         _cache[RINGS] = payload(RINGS)

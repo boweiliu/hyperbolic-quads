@@ -1,5 +1,7 @@
 # Hyperbolic Quads
 
+Live at <https://boweiliu.github.io/hyperbolic-quads/>.
+
 An interactive view of the all-quadrilateral grid of the hyperbolic plane: the
 `{6,6}` tiling subdivided into its two quad types (see
 `docs/quad-subdivision.md`), drawn in the Poincaré disk.
@@ -15,6 +17,16 @@ quads, the corner kites, are light and dark blue. Neighbouring quads always diff
 
 ```bash
 hyperbolic-quads          # serves on $HYPERBOLIC_QUADS_PORT, default 8086
+```
+
+## Static site
+
+The files at the repo root (`index.html`, `app.css`, `app.js`, `icon.svg`,
+`quads.json`) are the page built to run with no server, served by GitHub Pages.
+Rebuild them after changing the app:
+
+```bash
+hyperbolic-quads-site .   # or: python -m hyperbolic_quads.build_site .
 ```
 
 ## Layout

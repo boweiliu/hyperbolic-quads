@@ -397,7 +397,7 @@ canvas.addEventListener(
 // --- start ------------------------------------------------------------------
 
 async function start() {
-  const response = await fetch("/api/quads");
+  const response = await fetch("quads.json");
   grid = await response.json();
   resize();
   new ResizeObserver(resize).observe(canvas);

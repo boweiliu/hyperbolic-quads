@@ -103,4 +103,4 @@ Order of work:
 hyperbolic-quads     # serves on $HYPERBOLIC_QUADS_PORT, default 8086
 ```
 
-Routes: `/` the page, `/api/quads` the patch as JSON, `/favicon.ico`.
+Routes: `/` the page, `/api/quads` (also `/quads.json`) the patch as JSON, `/favicon.ico`.
