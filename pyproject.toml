@@ -1,0 +1,13 @@
+[project]
+name = "hyperbolic-quads"
+version = "0.1.0"
+description = "An all-quadrilateral grid in the hyperbolic plane, built from the {6,6} tiling"
+requires-python = ">=3.12"
+dependencies = ["flask>=3.1,<4"]
+
+[project.scripts]
+hyperbolic-quads = "hyperbolic_quads.webapp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

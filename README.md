@@ -1,0 +1,31 @@
+# Hyperbolic Quads
+
+An interactive view of the all-quadrilateral grid of the hyperbolic plane: the
+`{6,6}` tiling subdivided into its two quad types (see
+`docs/quad-subdivision.md`), drawn in the Poincaré disk.
+
+- **W A S D** pan the view (S moves the view down, A moves it left).
+- **Q / E** zoom out and in (Shift for faster).
+- Drag to pull the grid, scroll to zoom.
+
+Type B quads, the three-right-angle rectangles, are red and yellow; type A
+quads, the corner kites, are blue and green. Neighbouring quads always differ.
+
+## Running
+
+```bash
+hyperbolic-quads          # serves on $HYPERBOLIC_QUADS_PORT, default 8086
+```
+
+## Layout
+
+- `hyperbolic_quads/geometry.py` — hyperbolic constructions in the Poincaré disk
+  (Möbius moves, geodesic reflection, midpoint).
+- `hyperbolic_quads/tiling.py` — the regular `{p,q}` tiling as a patch of faces.
+- `hyperbolic_quads/quads.py` — the quad subdivision of one face and the
+  two-colouring of the whole grid.
+- `hyperbolic_quads/webapp.py` — the page and `/api/quads`.
+- `hyperbolic_quads/web/` — the canvas view and its camera.
+
+`docs/quad-subdivision.md` copies the construction note from the earlier
+Hyperbolic Tilings app.

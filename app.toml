@@ -1,0 +1,15 @@
+name = "hyperbolic-quads"
+display_name = "Hyperbolic Quads"
+description = "Pan and zoom around the all-quadrilateral grid of the hyperbolic plane."
+icon = "hyperbolic_quads/web/static/icon.svg"
+priority = "user"
+program = "hyperbolic-quads"
+stop_when_no_windows = true
+
+[preview]
+env = { HYPERBOLIC_QUADS_PORT = "{port:main}" }
+
+[[launch_paths]]
+id = "grid"
+label = "Grid"
+path = "/"
