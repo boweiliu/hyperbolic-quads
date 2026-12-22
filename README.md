@@ -27,5 +27,11 @@ hyperbolic-quads          # serves on $HYPERBOLIC_QUADS_PORT, default 8086
 - `hyperbolic_quads/webapp.py` — the page and `/api/quads`.
 - `hyperbolic_quads/web/` — the canvas view and its camera.
 
-`docs/quad-subdivision.md` copies the construction note from the earlier
-Hyperbolic Tilings app.
+## Docs
+
+- `docs/quad-grid-app.md` — the app as built: the grid, the colouring, the
+  camera, the drawing, and what is still missing (the grid is a finite patch,
+  so panning is clamped until it grows as you go).
+- `docs/quad-subdivision.md` — the construction of the two quad types, copied
+  from the earlier Hyperbolic Tilings app.
+- `examples/quad-subdivision-sketch.json` — the sketch those points came from.
